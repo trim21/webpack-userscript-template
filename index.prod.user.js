@@ -209,7 +209,7 @@ module.exports = function (i) {
 /******/ 			while(i < definition.length) {
 /******/ 				var key = definition[i++];
 /******/ 				var binding = definition[i++];
-/******/ 				var descriptor = binding === 0 ? { enumerable: true, value: definition[i++] } : { enumerable: true, get: binding };
+/******/ 				var descriptor = binding ? { enumerable: true, get: binding } : { enumerable: true, value: definition[i++] };
 /******/ 				if(!__webpack_require__.o(exports, key)) Object.defineProperty(exports, key, descriptor);
 /******/ 			}
 /******/ 		} else {
@@ -683,7 +683,7 @@ function gmXHRMethod(method) {
     throw new Error(`unsupported http method ${method}`);
 }
 
-
+;
 //# sourceMappingURL=index.mjs.map
 
 ;// ./src/index.ts
