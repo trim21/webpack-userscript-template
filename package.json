@@ -38,7 +38,7 @@
     "husky": "^9.1.7",
     "less": "^4.9.1",
     "less-loader": "^13.1.1",
-    "lint-staged": "^17.6.0",
+    "lint-staged": "^17.6.3",
     "prettier": "^3.9.10",
     "style-loader": "^4.0.0",
     "ts-loader": "^9.6.2",
