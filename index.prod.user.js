@@ -683,7 +683,7 @@ function gmXHRMethod(method) {
     throw new Error(`unsupported http method ${method}`);
 }
 
-;
+
 //# sourceMappingURL=index.mjs.map
 
 ;// ./src/index.ts
