@@ -41,7 +41,7 @@
     "lint-staged": "^17.7.1",
     "prettier": "^3.10.3",
     "style-loader": "^4.0.0",
-    "ts-loader": "^9.6.2",
+    "ts-loader": "^10.0.1",
     "typescript": "^5.9.3",
     "userscript-metadata-webpack-plugin": "^0.4.2",
     "webpack": "^5.114.5",
