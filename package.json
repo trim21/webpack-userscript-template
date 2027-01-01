@@ -32,7 +32,7 @@
     "@types/greasemonkey": "^4.0.7",
     "@types/jquery": "^4.0.1",
     "@types/node": "^26.6.12",
-    "browserslist": "^4.29.6",
+    "browserslist": "^4.30.0",
     "cross-env": "^10.1.0",
     "css-loader": "^7.1.5",
     "husky": "^9.1.7",
